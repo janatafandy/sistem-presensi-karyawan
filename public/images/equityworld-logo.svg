@@ -1,0 +1,47 @@
+<svg width="900" height="420" viewBox="0 0 900 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="420" fill="#F2F3F4"/>
+  <g opacity="0.9">
+    <path d="M125 120C165 75 240 52 312 57C405 62 487 122 527 190C560 247 566 311 529 349C485 392 402 355 330 346C258 337 184 361 144 316C96 266 94 182 125 120Z" fill="#F57C00"/>
+    <path d="M171 110C209 92 247 94 283 104C334 117 381 142 420 183C368 165 323 163 279 177C225 193 182 226 155 260C141 228 143 165 171 110Z" fill="#F9A826" opacity="0.92"/>
+    <path d="M165 132C233 152 298 170 357 219C290 235 231 261 189 307C171 279 163 227 165 132Z" fill="#F3F3F3" opacity="0.8"/>
+    <path d="M500 115C545 147 576 185 590 228C560 235 524 235 487 223C487 184 487 144 500 115Z" fill="#F5F5F5" opacity="0.9"/>
+    <circle cx="324" cy="192" r="134" stroke="#F57C00" stroke-width="12"/>
+    <path d="M176 190C214 118 280 80 359 82C430 83 498 117 547 184" stroke="#F57C00" stroke-width="12" stroke-linecap="round"/>
+    <path d="M244 331C299 280 351 261 423 255" stroke="#F57C00" stroke-width="12" stroke-linecap="round"/>
+    <path d="M224 110C302 125 373 158 439 217" stroke="#F57C00" stroke-width="12" stroke-linecap="round"/>
+    <path d="M197 292C259 243 326 219 391 223" stroke="#F57C00" stroke-width="12" stroke-linecap="round"/>
+    <path d="M305 58V342" stroke="#F57C00" stroke-width="8" stroke-linecap="round" opacity="0.7"/>
+    <path d="M180 192H469" stroke="#F57C00" stroke-width="8" stroke-linecap="round" opacity="0.7"/>
+    <path d="M320 45C410 83 466 154 482 229C468 274 434 322 382 357C282 324 224 274 204 204C229 138 262 93 320 45Z" fill="#F57C00" opacity="0.22"/>
+  </g>
+
+  <g>
+    <rect x="490" y="140" width="220" height="220" rx="18" fill="#F0F1F2" stroke="#5D5F61" stroke-width="10"/>
+    <g fill="#1C1D1F">
+      <rect x="520" y="170" width="32" height="32"/>
+      <rect x="560" y="170" width="32" height="32"/>
+      <rect x="600" y="170" width="32" height="32"/>
+      <rect x="640" y="170" width="32" height="32"/>
+      <rect x="520" y="210" width="32" height="32"/>
+      <rect x="560" y="210" width="32" height="32"/>
+      <rect x="600" y="210" width="32" height="32"/>
+      <rect x="640" y="210" width="32" height="32"/>
+      <rect x="520" y="250" width="32" height="32"/>
+      <rect x="560" y="250" width="32" height="32"/>
+      <rect x="600" y="250" width="32" height="32"/>
+      <rect x="640" y="250" width="32" height="32"/>
+      <rect x="520" y="290" width="32" height="32"/>
+      <rect x="560" y="290" width="32" height="32"/>
+      <rect x="600" y="290" width="32" height="32"/>
+      <rect x="640" y="290" width="32" height="32"/>
+    </g>
+    <path d="M653 279L670 294L706 258" stroke="#F57C00" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="684" cy="223" r="28" fill="#F57C00"/>
+    <path d="M673 223L681 231L696 217" stroke="white" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="450" y="365" text-anchor="middle" fill="#232C35" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="800" letter-spacing="2">EQUITYWORLD</text>
+  <text x="450" y="405" text-anchor="middle" fill="#F57C00" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700" letter-spacing="11">FUTURES</text>
+  <path d="M206 126C220 84 267 59 320 58C378 57 423 83 443 123" stroke="#F57C00" stroke-width="10" stroke-linecap="round" opacity="0.8"/>
+  <path d="M199 264C232 303 278 329 330 334C392 340 447 311 476 271" stroke="#5D5F61" stroke-width="10" stroke-linecap="round" opacity="0.7"/>
+</svg>

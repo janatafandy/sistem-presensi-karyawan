@@ -1,0 +1,243 @@
+.sidebar-profile-photo {
+    display: block;
+    flex: 0 0 34px;
+    width: 34px;
+    height: 34px;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.scan-employee-profile {
+    display: flex;
+    justify-content: center;
+    margin: 0 0 12px;
+}
+
+.scan-employee-profile img,
+.scan-profile-placeholder {
+    display: grid;
+    width: 82px;
+    height: 82px;
+    min-width: 82px;
+    max-width: 82px;
+    aspect-ratio: 1 / 1;
+    place-items: center;
+    border: 3px solid #fff;
+    border-radius: 50%;
+    background: #e8f4ed;
+    box-shadow: 0 5px 18px rgba(31, 75, 58, .14);
+    color: #327761;
+    font-size: 30px;
+    font-weight: 700;
+    object-fit: cover;
+}
+
+.corporate-profile-body {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 26px;
+}
+
+.corporate-profile-photo {
+    display: block;
+    width: 112px;
+    height: 112px;
+    flex: 0 0 112px;
+    min-width: 112px;
+    max-width: 112px;
+    aspect-ratio: 1 / 1;
+    border: 3px solid #e8edf4;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.corporate-profile-photo-placeholder {
+    display: grid;
+    place-items: center;
+    background: #e8f4ed;
+    color: #327761;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.corporate-profile-form {
+    display: flex;
+    flex: 1;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+.corporate-profile-form .corporate-form-field {
+    flex: 1 1 260px;
+}
+
+.corporate-form-error {
+    color: #a53f4c !important;
+}
+
+.dashboard-page .dashboard-button.dashboard-action-disabled:disabled,
+.dashboard-page .dashboard-button.dashboard-action-disabled:disabled:hover {
+    background: #aab3b0 !important;
+    border-color: #aab3b0 !important;
+    box-shadow: none !important;
+    color: #fff !important;
+    cursor: not-allowed !important;
+    opacity: .8;
+}
+
+.dashboard-page .dashboard-quick-action.dashboard-action-disabled:disabled,
+.dashboard-page .dashboard-quick-action.dashboard-action-disabled:disabled:hover {
+    background: #f0f2f1 !important;
+    border-color: #d7ddda !important;
+    color: #77817d !important;
+    cursor: not-allowed !important;
+}
+
+.option-btn:disabled {
+    background: #aeb7c2 !important;
+    box-shadow: none;
+    color: #f7f8fa;
+    filter: grayscale(.85);
+    opacity: 1;
+}
+
+.status-grid[hidden] {
+    display: none !important;
+}
+
+.location-check-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 18px;
+    border: 1px solid #dbe8f0;
+    border-radius: 14px;
+    background: #f6fafc;
+    color: #526879;
+    text-align: center;
+}
+
+.leave-metric-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.leave-progress {
+    margin: 0 0 18px;
+    padding: 16px 18px;
+    border: 1px solid #e1e9df;
+    border-radius: 12px;
+    background: #fffefa;
+}
+
+.leave-progress-label {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 10px;
+    color: #60766b;
+    font-size: 12px;
+}
+
+.leave-progress-track {
+    height: 9px;
+    overflow: hidden;
+    border-radius: 999px;
+    background: #e7eee9;
+}
+
+.leave-progress-track span {
+    display: block;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #4a9b7e, #75bea1);
+}
+
+.leave-form-panel,
+.leave-history-panel {
+    margin-bottom: 18px;
+}
+
+.leave-form {
+    display: grid;
+    gap: 16px;
+    padding: 22px;
+}
+
+.leave-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.leave-duration-preview {
+    margin: 0;
+    border: 1px solid #d5e4dc;
+    border-radius: 9px;
+    background: #f1f7f3;
+    color: #315c4d;
+    padding: 12px 14px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.leave-form label {
+    display: block;
+    margin-bottom: 7px;
+    color: #526879;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.leave-form input,
+.leave-form textarea {
+    width: 100%;
+    border: 1px solid #dfe7e4;
+    border-radius: 9px;
+    background: #fff;
+    color: #263d33;
+    padding: 11px 12px;
+}
+
+.leave-form textarea {
+    resize: vertical;
+}
+
+.leave-form .corporate-action {
+    justify-self: start;
+}
+
+.leave-admin-actions {
+    display: flex;
+    gap: 7px;
+}
+
+.leave-admin-actions form {
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .leave-metric-grid,
+    .leave-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .corporate-profile-body {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .corporate-profile-form,
+    .corporate-profile-form .corporate-form-field {
+        width: 100%;
+    }
+
+    .corporate-profile-form .corporate-action {
+        width: 100%;
+        justify-content: center;
+    }
+}

@@ -1,0 +1,70 @@
+.face-capture {
+    display: grid;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.face-capture-description,
+.face-enroll-privacy {
+    color: #64748b;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.face-capture-preview {
+    width: min(100%, 520px);
+    max-height: 60vh;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 16px;
+    background: #0f172a;
+}
+
+.face-capture-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.face-capture-actions .btn-upload {
+    align-items: center;
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    color: #0f172a;
+    cursor: pointer;
+    display: inline-flex;
+    font: inherit;
+    gap: 8px;
+    padding: 10px 14px;
+}
+
+.face-capture [hidden] {
+    display: none !important;
+}
+
+.face-capture-status {
+    color: #475569;
+    margin: 0;
+}
+
+.face-capture-error {
+    color: #b42318;
+    font-weight: 600;
+    margin: 0;
+}
+
+.face-enroll-profile {
+    display: grid;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+.face-enroll-profile strong {
+    font-size: 1.2rem;
+}
+
+.face-enroll-privacy {
+    font-size: 0.9rem;
+    margin-top: 18px;
+}
